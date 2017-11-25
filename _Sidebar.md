@@ -1,3 +1,3 @@
 * Housing
-** Where to find
+* * Where to find
 ** Documents
