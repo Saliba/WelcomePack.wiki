@@ -1,3 +1,15 @@
 * Housing
    * Where to find
-   * Documents
+   * Necessary documents
+* Bank account
+   * Available banks
+   * Necessary documents
+   * How to open it
+* DigiD
+   * What is it
+   * How to get it
+* 30% Rulling
+   * Benefits from it
+   * Can I get it
+* Shared Cars
+* Driver license
