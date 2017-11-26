@@ -8,6 +8,7 @@
 * Feijão
   * Can be found on Albert Heijn, usually €2.30 per kg
 * Arroz
+
 ![Jumbo](https://raw.githubusercontent.com/Saliba/WelcomePack/master/Pictures/arroz.jpg)
 * Açaí
   * [Delivery](https://www.acaiamsterdam.nl/)
