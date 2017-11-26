@@ -1,6 +1,8 @@
-## How to get it
+## Requirements
 * You have a EU driver license
 * You have the 30% Ruling
+
+Obs: Your partner can also get it using the same process
 
 ## Exchange the driver license using 30% Ruling
 * Go to [CBR website](https://www.cbr.nl/gezondheidsverklaring-kopen.pp)
