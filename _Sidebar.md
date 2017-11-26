@@ -2,8 +2,7 @@
    * [Where to find](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
 * Bank account
    * [Bank account](https://github.com/Saliba/WelcomePack/wiki/bank-account)
-   * Necessary documents
-   * How to open it
+   * [Necessary documents](https://github.com/Saliba/WelcomePack/wiki/necessary-documents)
 * DigiD
    * What is it
    * How to get it
