@@ -14,7 +14,9 @@
   * [Pickup](http://casabrasilportugal.nl/)
 * Creme de leite
   * Can be found in several Dutch Markets
-     ![Creme de Leite](https://github.com/Saliba/WelcomePack/blob/master/Pictures/cremedeleite.jpg)
+
+![Creme de Leite](https://github.com/Saliba/WelcomePack/blob/master/Pictures/cremedeleite.jpg)
 * Leite condensado
   * Can be found in several Dutch Markets
-     ![Leite condensado](https://www.frieschevlag.nl/media/om0532acxa2fu5dbqthws1k5n-w320-h320-q90-f)
+
+![Leite condensado](https://www.frieschevlag.nl/media/om0532acxa2fu5dbqthws1k5n-w320-h320-q90-f)
