@@ -1,6 +1,5 @@
 * Housing
    * [Where to find](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
-   * Necessary documents
 * Bank account
    * Available banks
    * Necessary documents
