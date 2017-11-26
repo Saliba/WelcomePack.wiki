@@ -1,13 +1,10 @@
-* Housing
-   * [Where to find](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
-* Bank account
+* [Housing](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
+* Money
    * [Bank account](https://github.com/Saliba/WelcomePack/wiki/bank-account)
    * [Necessary documents](https://github.com/Saliba/WelcomePack/wiki/necessary-documents)
-* DigiD
-   * What is it
-   * How to get it
-* 30% Rulling
-   * Benefits from it
-   * Can I get it
-* Shared Cars
-* Driver license
+   * [Money Transfer](https://github.com/Saliba/WelcomePack/wiki/money-transfer)
+* [DigiD](https://github.com/Saliba/WelcomePack/wiki/digid)
+* [Health Insurance](https://github.com/Saliba/WelcomePack/wiki/health-insurance)
+* [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-ruling)
+* [Shared Cars](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
+* [Driver license](https://github.com/Saliba/WelcomePack/wiki/driver-license)
