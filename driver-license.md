@@ -1,0 +1,11 @@
+## How to get it
+* You have a EU driver license
+* You have the 30% Ruling
+
+## Exchange the driver license using 30% Ruling
+* Go to [CBR website](https://www.cbr.nl/gezondheidsverklaring-kopen.pp)
+* Answer the questions for your own exam
+* If you are approved, you will receive one letter in a week
+* Schedule an appointment on the gemeente where you live for License Exchange
+* Bring the letter from CBR (both in English and Dutch) your 30% Ruling, ID and a debit card
+* It should be ready to pickup in a week
