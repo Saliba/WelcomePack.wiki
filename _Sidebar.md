@@ -6,6 +6,6 @@
   * [How to get it](https://github.com/Saliba/WelcomePack/wiki/get-digid)
 * Health Insurance
   * [What are the options](https://github.com/Saliba/WelcomePack/wiki/health-insurance)
-* [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-ruling-requirements)
+* [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-requirements)
 * [Shared Cars](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
 * [Driver license](https://github.com/Saliba/WelcomePack/wiki/license-process)
