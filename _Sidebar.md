@@ -1,7 +1,7 @@
 * Housing
    * [Where to find](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
 * Bank account
-   * Available banks
+   * [Bank account](https://github.com/Saliba/WelcomePack/wiki/bank-account)
    * Necessary documents
    * How to open it
 * DigiD
