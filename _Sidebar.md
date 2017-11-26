@@ -1,5 +1,4 @@
-* Housing
-   * [Where to find](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
+* [Housing](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
 * Bank account
    * [Bank account](https://github.com/Saliba/WelcomePack/wiki/bank-account)
    * [Necessary documents](https://github.com/Saliba/WelcomePack/wiki/necessary-documents)
