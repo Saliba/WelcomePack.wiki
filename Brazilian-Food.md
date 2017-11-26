@@ -9,7 +9,7 @@
   * Can be found on Albert Heijn, usually €2.30 per kg
 * Arroz
 
-![Jumbo](https://raw.githubusercontent.com/Saliba/WelcomePack/master/Pictures/arroz.jpg)
+  ![Jumbo](https://raw.githubusercontent.com/Saliba/WelcomePack/master/Pictures/arroz.jpg)
 * Açaí
   * [Delivery](https://www.acaiamsterdam.nl/)
   * [Pickup](http://casabrasilportugal.nl/)
@@ -20,4 +20,4 @@
 * Leite condensado
   * Can be found in several Dutch Markets
 
-![Leite condensado](https://www.frieschevlag.nl/media/om0532acxa2fu5dbqthws1k5n-w320-h320-q90-f)
+  ![Leite condensado](https://www.frieschevlag.nl/media/om0532acxa2fu5dbqthws1k5n-w320-h320-q90-f)
