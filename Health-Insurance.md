@@ -1,5 +1,5 @@
 ## Requirments
-* DigiD
+* [DigiD](https://github.com/Saliba/WelcomePack/wiki/digid)
 
 ## Health comparison website
 * [Independer](independer.nl)
