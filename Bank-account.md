@@ -11,7 +11,7 @@
 ## Alternative banks
 * Bunq
   * Free account
-  * Pay for the debit card - 9 euro
+  * You can pay for a debit card
 
 * [N26](https://n26.com/eu/referral?token=3d452f6afa74432b84865841cc7357d3&utm_source=crm&utm_medium=systemmail&utm_campaign=invite_friends_personal)
   * Pre-payed debit card
