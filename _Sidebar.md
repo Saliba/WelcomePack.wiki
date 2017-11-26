@@ -7,3 +7,5 @@
 * [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-ruling)
 * [Shared Cars](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
 * [Driver license](https://github.com/Saliba/WelcomePack/wiki/license-process)
+
+### You can also try to open the bank account on the ABNAmro in the Schiphol airport using your work contract if you are lucky and persistent
