@@ -6,4 +6,4 @@
 * [Health Insurance](https://github.com/Saliba/WelcomePack/wiki/health-insurance)
 * [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-ruling)
 * [Shared Cars](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
-* [Driver license](https://github.com/Saliba/WelcomePack/wiki/license-process)
+* [Driver license](https://github.com/Saliba/WelcomePack/wiki/driver-license)
