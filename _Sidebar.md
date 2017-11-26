@@ -2,6 +2,7 @@
 * Bank account
    * [Bank account](https://github.com/Saliba/WelcomePack/wiki/bank-account)
    * [Necessary documents](https://github.com/Saliba/WelcomePack/wiki/necessary-documents)
+   * [Money Transfer](https://github.com/Saliba/WelcomePack/wiki/money-transfer)
 * [DigiD](https://github.com/Saliba/WelcomePack/wiki/digid)
 * [Health Insurance](https://github.com/Saliba/WelcomePack/wiki/health-insurance)
 * [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-ruling)
