@@ -10,7 +10,5 @@
 * 30% Rulling
    * [Requirements](https://github.com/Saliba/WelcomePack/wiki/30-ruling-requirements)
    * [Benefits from it](https://github.com/Saliba/WelcomePack/wiki/30-ruling-benefits)
-* Shared Cars
-   * [Options](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
-* Driver license
-   * [Process](https://github.com/Saliba/WelcomePack/wiki/license-process)
+* [Shared Cars](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
+* [Driver license](https://github.com/Saliba/WelcomePack/wiki/license-process)
