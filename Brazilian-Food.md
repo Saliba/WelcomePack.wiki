@@ -1,9 +1,20 @@
 * Requeijão
+  * Can be found on the Turkish stores
+     * Almere - https://www.almerecentrum.nl/winkel/saffraan-minimarket/
+  ![Requeijão](https://github.com/Saliba/WelcomePack/blob/master/Pictures/Puck.jpg)
 * Doce de leite
+  * [Delivery](https://www.mate-tee.de)
+  * [Pickup](http://casabrasilportugal.nl/)
 * Feijão
+  * Can be found on Albert Heijn, usually €2.30 per kg
 * Arroz
+  * 
 * Açaí
+  * [Delivery](https://www.acaiamsterdam.nl/)
+  * [Pickup](http://casabrasilportugal.nl/)
 * Creme de leite
+  * Can be found in several Dutch Markets
+![Creme de Leite](https://github.com/Saliba/WelcomePack/blob/master/Pictures/cremedeleite.jpg)
 * Leite condensado
   * Can be found in several Dutch Markets
-  * ![Leite condensado](https://www.frieschevlag.nl/media/om0532acxa2fu5dbqthws1k5n-w320-h320-q90-f)
+![Leite condensado](https://www.frieschevlag.nl/media/om0532acxa2fu5dbqthws1k5n-w320-h320-q90-f)
