@@ -1,6 +1,7 @@
 ## Requirements
 * You have a EU driver license
 * You have the 30% Ruling
+* Picture with the same requirements as the passport
 
 Obs: Your partner can also get it using the same process
 
