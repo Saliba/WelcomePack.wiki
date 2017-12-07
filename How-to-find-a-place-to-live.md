@@ -1,3 +1,6 @@
+## DON'T GET SCAMMED
+Don't pay anything in advance, without seeing the landlord and the house.
+
 ## House hunt websites
 
 * https://www.funda.nl/
