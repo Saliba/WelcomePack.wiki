@@ -16,7 +16,7 @@ The Deductible is the maximum amount that you have to pay before the insurance s
 It is based on the calendar year.
 You can choose the Deductible up to 885 euro depending on the provider.
 
-Personal note, I have chosen the 500 euro deductible because I am young and I don't have any known health problems and I pay 78,50 € per month on [Anderzorg](https://tipeenvriend.anderzorg.nl/lucas-10/anderzorg-zorgverzekering)
-
 Example:
 Your Deductible is €385 (minimum allowed) and you had a surgery that costs €500, you will need to pay €385 and your insurance will pay €115
+
+>Personal note, I have chosen the 500 euro deductible because I am young and I don't have any known health problems and I pay 78,50 € per month on [Anderzorg](https://tipeenvriend.anderzorg.nl/lucas-10/anderzorg-zorgverzekering)
