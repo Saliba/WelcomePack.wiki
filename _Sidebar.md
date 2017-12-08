@@ -10,3 +10,4 @@
 * [Shared Cars](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
 * [Driver license](https://github.com/Saliba/WelcomePack/wiki/driver-license)
 * [Brazilian Food](https://github.com/Saliba/WelcomePack/wiki/brazilian-food)
+* [Butcher House](https://github.com/Saliba/WelcomePack/wiki/butcher-house)
