@@ -1,0 +1,1 @@
+### Invitation letter is a nice to have when you are receiving visitors that are going to stay in your house
