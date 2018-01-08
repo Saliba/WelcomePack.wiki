@@ -12,7 +12,7 @@ Don't pay anything in advance, without seeing the landlord and the house.
 * Work contract
 * BSN
 * ID/Passport
-* Money (usually 2 months deposit for first time renting)
+* Money (usually 2 months deposit for first time renting + 1st month in advance)
 
 
 Obs:
