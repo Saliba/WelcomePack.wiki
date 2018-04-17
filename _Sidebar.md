@@ -4,6 +4,7 @@
    * [Necessary documents](https://github.com/Saliba/WelcomePack/wiki/necessary-documents)
    * [Money Transfer](https://github.com/Saliba/WelcomePack/wiki/money-transfer)
    * [CreditCard](https://github.com/Saliba/WelcomePack/wiki/credit-card)
+   * [Tax Declaration](https://github.com/Saliba/WelcomePack/wiki/tax-declaration)
 * [DigiD](https://github.com/Saliba/WelcomePack/wiki/digid)
 * [Health Insurance](https://github.com/Saliba/WelcomePack/wiki/health-insurance)
 * [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-ruling)
@@ -13,4 +14,3 @@
 * [Brazilian Food](https://github.com/Saliba/WelcomePack/wiki/brazilian-food)
 * [Butcher House](https://github.com/Saliba/WelcomePack/wiki/butcher-house)
 * [Invitation Letter](https://github.com/Saliba/WelcomePack/wiki/invitation-letter)
-* [Tax Declaration](https://github.com/Saliba/WelcomePack/wiki/tax-declaration)
