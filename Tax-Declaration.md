@@ -1,6 +1,6 @@
 # First and last tax declaration
 
-On the following year of your arrival in The Netherlands you need to fill a form called form-m. This form is used to inform Dutch government about your previous living country and when you moved here.
+On the following year of your arrival in The Netherlands you need to fill a form called form-m. This form is used to inform Dutch government about your previous country and when you moved here.
 
 I've used the service of https://tssolutions.nl/
 
