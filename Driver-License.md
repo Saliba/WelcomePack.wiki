@@ -16,4 +16,4 @@ Obs: Your partner can also get it using the same process
 ## Faq
 
 * May I exchange a temporary driving permit ?
-* * Yes, at least for Brazilian drivers you can exchange your temporary license to a dutch one if it is still valid.
+ * Yes, at least for Brazilian drivers you can exchange your temporary license to a dutch one if it is still valid.
