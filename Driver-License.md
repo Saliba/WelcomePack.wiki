@@ -12,3 +12,8 @@ Obs: Your partner can also get it using the same process
 * Bring the letter from CBR (both in English and Dutch) your 30% Ruling, your Dutch ID, a debit card and the picture
 * It should be ready to pickup in a week
   * You can also get back your driver license depending on the country that issued it, for Brazilian drivers you can get them on the Consulate in Roterdam
+
+## Faq
+
+* May I exchange a temporary driving permit ?
+* * Yes, at least for Brazilian drivers you can exchange your temporary license to a dutch one if it is still valid.
