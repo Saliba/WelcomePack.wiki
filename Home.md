@@ -14,4 +14,4 @@
 * [Brazilian Food](https://github.com/Saliba/WelcomePack/wiki/brazilian-food)
 * [Butcher House](https://github.com/Saliba/WelcomePack/wiki/butcher-house)
 * [Invitation Letter](https://github.com/Saliba/WelcomePack/wiki/invitation-letter)
-* [Fun stuff] (https://github.com/Saliba/WelcomePack/wiki/boat-rental)
+* [Fun stuff](https://github.com/Saliba/WelcomePack/wiki/boat-rental)
