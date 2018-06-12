@@ -16,11 +16,9 @@ me on the telephone number below.
 
 Best regards,
 
-(SIGNATURE)
 
-_________________________________
 
-YOUR NAME
+YOUR NAME (Signature on top of it)
 
 Phone:
 
