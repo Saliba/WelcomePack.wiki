@@ -17,4 +17,4 @@ https://beefensteak.nl/ they have some nice cuts, like picanha from different co
 https://www.meerdanvlees.nl/ cheaper than beef en steak but does not have premium quality meat.
 
 ## Muscle Food
-Has some packages with a lot of low fat meat https://nl.musclefood.com/
+~~Has some packages with a lot of low fat meat https://nl.musclefood.com/~~
