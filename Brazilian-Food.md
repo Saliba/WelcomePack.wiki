@@ -14,6 +14,7 @@
 * Açaí
   * [Delivery](https://www.acaiamsterdam.nl/)
   * [Pickup](http://casabrasilportugal.nl/)
+  * [Delivery](https://www.acaibowlamsterdam.nl/) Free shipping over € 20 
 * Creme de leite
   * Can be found in several Dutch Markets
 
