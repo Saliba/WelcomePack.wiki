@@ -20,3 +20,6 @@ Example:
 Your Deductible is €385 (minimum allowed) and you had a surgery that costs €500, you will need to pay €385 and your insurance will pay €115
 
 >Personal note, I have chosen the 500 euro deductible because I am young and I don't have any known health problems, therefore I pay only 78,50 € per month on [Anderzorg](https://tipeenvriend.anderzorg.nl/lucas-10/anderzorg-zorgverzekering)
+
+## European Health Insurance
+You can apply [here](https://www.ehic.nl/) to get a health insurance card that is valid within other European countries. You must read the policy to find out what's applicable.
