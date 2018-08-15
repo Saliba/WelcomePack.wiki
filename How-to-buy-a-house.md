@@ -4,7 +4,7 @@
 1. Find a nice property on [Funda](https://www.funda.nl/en/)
 1. Bid on the house
 1. Fail miserably
-1. Go Back to step 2
+1. Go Back to step 2 until you get your bid accepted
 1. If you manage to outbid (usually around 15k-20k outside Amsterdam)
 1. Get a inspection report (not required) it will tell you about the house conditions and the repairs that needs to be done
 1. Sign the bidding contract which will tell you when you get the keys
