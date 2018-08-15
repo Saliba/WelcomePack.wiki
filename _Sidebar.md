@@ -1,4 +1,6 @@
-* [Housing](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
+* House
+   * [Rent](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
+   * [Buy](https://github.com/Saliba/WelcomePack/wiki/How-to-buy-a-house)
 * Money
    * [Bank account](https://github.com/Saliba/WelcomePack/wiki/bank-account)
    * [Necessary documents](https://github.com/Saliba/WelcomePack/wiki/necessary-documents)
