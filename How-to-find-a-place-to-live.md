@@ -7,6 +7,11 @@ Don't pay anything in advance, without seeing the landlord and the house.
 * https://www.pararius.nl/
 * https://www.facebook.com/groups/396367587188451/
 
+## What you need to do
+* Always call to schedule a visit
+* They will inform you when it is and after the visit they will tell you how you should inform them that you want the house
+* You will need to gather the documents (Contract, Visa, etc) and send to them
+
 ## Requirements
 
 * Work contract
