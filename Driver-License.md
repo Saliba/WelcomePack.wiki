@@ -5,7 +5,7 @@
 Obs: Your partner can also get it using the same process
 
 ## Exchange the driver license using 30% Ruling
-* Go to [CBR website](https://www.cbr.nl/gezondheidsverklaring-kopen.pp)
+* Go to [CBR website](https://www.cbr.nl/nl/rijbewijs-halen/auto/gezondheidsverklaring-autorijbewijs.htm)
 * Answer the questions for your own exam
 * If you are approved, you will receive one letter in a week
 * Schedule an appointment on the gemeente where you live for License Exchange
