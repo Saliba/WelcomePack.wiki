@@ -6,6 +6,7 @@
 * Pay the tax depending on your family size
 * Ind might require last 3 payslips.
 * The process can take around 12 months.
+* Mosts cases, you need to give up on your current nacionality
 
 ## Permanent Residence
 * You must have a [Inburgeren diploma](https://github.com/Saliba/WelcomePack/wiki/inburgeren), valid ID and valid Passport.
