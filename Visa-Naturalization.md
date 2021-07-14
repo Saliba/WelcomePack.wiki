@@ -13,7 +13,7 @@
 * Pay € 192.00 tax.
 
 ## Free for the market Visa
-* You can change your visa to not depend on a sponsor company, to do that, you need to live in The Netherlands for 5 years. 
+* You can change your visa to not depend on the sponsoring of a company, to do that, you need to live in The Netherlands for 5 years. 
 * You can read more about it on the [Ind](https://ind.nl/en/work/working_in_the_Netherlands/Pages/Paid-employment.aspx)
 
 ## Continue with your current visa
