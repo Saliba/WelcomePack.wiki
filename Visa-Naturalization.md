@@ -1,0 +1,20 @@
+# After 5 years living in The Netherlands you have the following options
+
+## Naturalization
+* You must have a [Inburgering diploma](https://github.com/Saliba/WelcomePack/wiki/inburgering), valid ID and valid Passport.
+* Make an appointment on your local Municipality
+* Pay the tax depending on your family size
+* Ind might require last 3 payslips.
+* The process can take around 12 months.
+
+## Permanent Residence
+* You must have a [Inburgering diploma](https://github.com/Saliba/WelcomePack/wiki/inburgering), valid ID and valid Passport.
+* Make an appointment on your local Municipality
+* Pay € 192.00 tax.
+
+## Free for the market Visa
+You can change your visa to not depend on a sponsor company, to do that, you need to live in The Netherlands for 5 years. 
+You can read more about it on the [Ind](https://ind.nl/en/work/working_in_the_Netherlands/Pages/Paid-employment.aspx)
+
+## Continue with your current visa
+Don't need to do anything.
