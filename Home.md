@@ -17,5 +17,5 @@
 * [Butcher House](https://github.com/Saliba/WelcomePack/wiki/butcher-house)
 * [Invitation Letter](https://github.com/Saliba/WelcomePack/wiki/invitation-letter)
 * [Visa/Naturalization](https://github.com/Saliba/WelcomePack/wiki/visa-naturalization)
-* [Inburgering](https://github.com/Saliba/WelcomePack/wiki/inburgering)
+* [Inburgering](https://github.com/Saliba/WelcomePack/wiki/inburgeren)
 * [Fun stuff](https://github.com/Saliba/WelcomePack/wiki/boat-rental)
