@@ -1,7 +1,7 @@
 # After 5 years living in The Netherlands you have the following options
 
 ## Naturalization
-* You must have a [Inburgeren diploma](https://github.com/Saliba/WelcomePack/wiki/inburgeren), valid ID and valid Passport.
+* You must have a [Inburgeren diploma](https://github.com/Saliba/WelcomePack/wiki/inburgeren), valid ID, valid Passport and a birth certificate.
 * Make an appointment on your local Municipality
 * Pay the tax depending on your family size
 * Ind might require last 3 payslips.
