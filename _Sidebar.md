@@ -8,7 +8,6 @@
    * [Tax Declaration](https://github.com/Saliba/WelcomePack/wiki/tax-declaration)
 * [DigiD](https://github.com/Saliba/WelcomePack/wiki/digid)
 * [Health Insurance](https://github.com/Saliba/WelcomePack/wiki/health-insurance)
-* [30% Rulling](https://github.com/Saliba/WelcomePack/wiki/30-ruling)
 * [Shared Cars](https://github.com/Saliba/WelcomePack/wiki/shared-cars)
 * [Fixed Expenses](https://github.com/Saliba/WelcomePack/wiki/fixed-expenses)
 * [Driver license](https://github.com/Saliba/WelcomePack/wiki/driver-license)
