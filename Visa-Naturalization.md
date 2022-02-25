@@ -7,6 +7,7 @@
 * Ind might require last 3 payslips.
 * The process can take around 12 months.
 * Mosts cases, you need to give up on your current nationality
+* When you request, please add it [Here](https://www.buitenlandsepartner.nl/showthread.php?60517-Overzicht-lijstje-van-de-naturalisatie-aanvragen/page99999)
 
 ## Permanent Residence
 * You must have a [Inburgeren diploma](https://github.com/Saliba/WelcomePack/wiki/inburgeren), valid ID and valid Passport.
