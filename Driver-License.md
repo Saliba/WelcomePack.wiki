@@ -11,7 +11,7 @@ Ps: Your partner can also get it using the same process
 * Schedule an appointment on the gemeente where you live for License Exchange
 * Bring the letter from CBR (both in English and Dutch) your 30% Ruling, your Dutch ID, a debit card and the picture
 * It should be ready to pickup in a week
-  * You can also get back your driver license depending on the country that issued it, for Brazilian drivers you can get them on the Consulate in Roterdam
+  * You can also get back your driver license depending on the country that issued it, for Brazilian drivers you can get them on the Consulate in Amsterdam
 
 ## Faq
 
