@@ -2,7 +2,7 @@
 * Your country have an agreement with Netherlands OR You have the 30% Ruling
 * Picture with the same requirements as the passport
 
-Obs: Your partner can also get it using the same process
+Ps: Your partner can also get it using the same process
 
 ## Exchange the driver license using 30% Ruling
 * Go to [CBR website](https://www.cbr.nl/nl/rijbewijs-halen/auto/gezondheidsverklaring-autorijbewijs.htm)
