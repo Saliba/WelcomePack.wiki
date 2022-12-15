@@ -15,6 +15,6 @@
 * [Butcher House](https://github.com/Saliba/WelcomePack/wiki/butcher-house)
 * [Invitation Letter](https://github.com/Saliba/WelcomePack/wiki/invitation-letter)
 * [Visa/Naturalization](https://github.com/Saliba/WelcomePack/wiki/visa-naturalization)
-* [Renouncing your nationality](https://github.com/Saliba/WelcomePack/wiki/renouncing)
+* [Renouncing your nationality](https://github.com/Saliba/WelcomePack/wiki/Renouncing-your-nationality)
 * [Inburgering](https://github.com/Saliba/WelcomePack/wiki/inburgeren)
 * [Passport Picture](https://github.com/Saliba/WelcomePack/wiki/picture)
