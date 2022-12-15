@@ -8,5 +8,6 @@ Steps:
 4. Go to [Sei](https://sei.mj.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0) and request a `Solicitação de Perda de Nacionalidade`
 5. Upload all documents required and fill the form there
 6. You will receive an email confirming that it was posted on the `Diário Oficial da União` after a few weeks
-
-7. To be continued...
+7. Make an appointment on Brazilian embassy website or just go there, bring your passport and the page of the `Diário Oficial da União` (can be on your device) to get a certificate that you have lost you citizenship
+8. Legalize the document received from the Brazilian embassy on [Ministry of Foreign Affairs](https://goo.gl/maps/rL2KnHPqNG3vAYLv7)
+9. When you get the letter requesting to lose your citizenship from IND, you send this Legalized document to them.
