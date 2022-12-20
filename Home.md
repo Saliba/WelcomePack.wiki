@@ -17,4 +17,4 @@
 * [Visa/Naturalization](https://github.com/Saliba/WelcomePack/wiki/visa-naturalization)
 * [Renouncing your nationality](https://github.com/Saliba/WelcomePack/wiki/Renouncing-your-nationality)
 * [Inburgering](https://github.com/Saliba/WelcomePack/wiki/inburgeren)
-* [Passport Picture](https://github.com/Saliba/WelcomePack/wiki/picture)
+* [Passport Picture](https://github.com/Saliba/WelcomePack/wiki/How-to-print-a-picture-for-passport-very-cheap)
