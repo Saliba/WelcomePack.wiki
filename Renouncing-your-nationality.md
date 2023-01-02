@@ -1,4 +1,4 @@
-# This process is for Brazilian nationals, it might be different for other countries.
+# Description for Brazilian nationals, it might be different for other countries.
 
 Steps:
 
