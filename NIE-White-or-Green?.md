@@ -8,6 +8,7 @@
 * Can be used to rent a place
 * Can be used to buy a house
 * Can be used to open an account on [N26](https://n26.com/r/lucasf9749)
+* You don't need a valid visa
 
 # Green
 ### Requirements:
