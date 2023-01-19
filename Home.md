@@ -22,4 +22,4 @@
 * Spain
    * [NIE](https://github.com/Saliba/WelcomePack/wiki/NIE)
    * [Beckham Law](https://github.com/Saliba/WelcomePack/wiki/beckham-law)
-   * [Seguridad Social](https://github.com/Saliba/WelcomePack/wiki/seguridad-social)
+   * [Public Health](https://github.com/Saliba/WelcomePack/wiki/Public-Health)
