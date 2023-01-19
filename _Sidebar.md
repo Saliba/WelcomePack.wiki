@@ -19,3 +19,7 @@
    * [Renouncing your nationality](https://github.com/Saliba/WelcomePack/wiki/Renouncing-your-nationality)
    * [Inburgering](https://github.com/Saliba/WelcomePack/wiki/inburgeren)
    * [Passport Picture](https://github.com/Saliba/WelcomePack/wiki/How-to-print-a-picture-for-passport-very-cheap)
+* Spain
+   * [NIE](https://github.com/Saliba/WelcomePack/wiki/NIE)
+   * [Beckham Law](https://github.com/Saliba/WelcomePack/wiki/beckham-law)
+   * [Public Health](https://github.com/Saliba/WelcomePack/wiki/Public-Health)
