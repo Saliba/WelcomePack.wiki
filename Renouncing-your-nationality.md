@@ -10,4 +10,4 @@ Steps:
 6. You will receive an email confirming that it was posted on the `Diário Oficial da União` after a few weeks
 7. Make an appointment on Brazilian embassy website or just go there, bring your passport and the page of the `Diário Oficial da União` (can be on your device) to get a certificate that you have lost you citizenship
 8. Legalize the document received from the Brazilian embassy on [Ministry of Foreign Affairs](https://goo.gl/maps/rL2KnHPqNG3vAYLv7)
-9. When you get the letter requesting to lose your citizenship from IND, you send this Legalized document to them.
+9. When you get the letter requesting to lose your citizenship from IND, you send this Legalized document to them, you can also upload it online.
