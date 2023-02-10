@@ -1,4 +1,4 @@
-# Allow you to pay only 24% tax on your incomes.
+## Allow you to pay only 24% tax on your incomes, similar to 30% rulling
 
 ## How to apply?
 
