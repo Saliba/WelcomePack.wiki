@@ -2,7 +2,7 @@
 
 Steps:
 
-1. Go to https://registrocivil.org.br/birth-certificate and request an updated birth certificate
+1. Go to https://registrocivil.org.br/birth-certificate and request a digital updated birth certificate
 2. Apostile, in Dutch, the document that you have received during the naturalization ceremony, which confirms that you are Dutch citizen
 3. Translate the document to Portuguese with a sworn public translator registered with the Boards of Trade of the Brazilian States
 4. Go to [Sei](https://sei.mj.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0) and request a `Solicitação de Perda de Nacionalidade`
