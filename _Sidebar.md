@@ -1,3 +1,5 @@
+* General
+   * [Converting CPF to foreign CPF](https://github.com/Saliba/WelcomePack/wiki/Converter-CPF-pra-estrangeiro)
 * Netherlands
    * House
       * [Rent](https://github.com/Saliba/WelcomePack/wiki/How-to-find-a-place-to-live)
