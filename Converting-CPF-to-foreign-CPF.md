@@ -1,0 +1,4 @@
+In order to do many legal things in Brazil, like bank accounts, solving brazilian government issues, you still need your CPF. To keep your CPF number even after losing your brazilian nationality, you need to convert it to a foreign CPF. To do this, you can follow the step by step below:
+1. Log in at[gov.br](www.gov.br) (create account if needed)
+2. Go to [Cadastro de Pessoa Física](https://www.gov.br/mre/pt-br/consulado-amsterda/outros-servicos/cadastro-de-pessoa-fisica-cpf)
+3. Fill up form [Formulário de Inscrição no CPF](https://servicos.receita.fazenda.gov.br/Servicos/CPF/cpfEstrangeiro/Fcpf.asp) found over there, and follow the step by step guide. It's also valid to attach the DOU where it says you lost you nationality, even though it's not a required item in the list there, sometimes they ask for it (I don't know why)
