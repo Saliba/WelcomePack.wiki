@@ -19,7 +19,7 @@
       * [Visa/Naturalization](https://github.com/Saliba/WelcomePack/wiki/visa-naturalization)
       * [Renouncing your nationality](https://github.com/Saliba/WelcomePack/wiki/Renouncing-your-nationality)
       * [Inburgering](https://github.com/Saliba/WelcomePack/wiki/inburgeren)
-      * [Converting CPF to foreign CPF](https://github.com/Saliba/WelcomePack/wiki/Converter-CPF-pra-estrangeiro)
+      * [Converting CPF to foreign CPF](https://github.com/Saliba/WelcomePack/wiki/Converting-CPF-to-foreign-CPF)
    * [Passport Picture](https://github.com/Saliba/WelcomePack/wiki/How-to-print-a-picture-for-passport-very-cheap)
 * Spain
    * [NIE](https://github.com/Saliba/WelcomePack/wiki/NIE)
