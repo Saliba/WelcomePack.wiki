@@ -1,0 +1,4 @@
+Para fazer muitas coisas no Brasil, com relação à órgãos governamentais, ou também contas em banco, etc, continua sendo preciso o CPF. Pra manter o seu número de CPF após você perder a nacionalidade brasileira, você precisa converter pra o tipo de CPF pra estrangeiro. Para isso, segue o passo a passo:
+1. Logar no [gov.br](www.gov.br) (caso não tenha conta, precisa criar uma)
+2. Entrar no link [Cadastro de Pessoa Física](https://www.gov.br/mre/pt-br/consulado-amsterda/outros-servicos/cadastro-de-pessoa-fisica-cpf)
+3. Preencher o [Formulário de Inscrição no CPF](https://servicos.receita.fazenda.gov.br/Servicos/CPF/cpfEstrangeiro/Fcpf.asp) lá encontrado e seguir o passo a passo da página. Também é válido mandar um anexo extra no email lá informado, contendo a publicação no DOU da perda da sua nacionalidade.
