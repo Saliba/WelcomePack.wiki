@@ -1,7 +1,7 @@
 # White
 ### Requirements:
 1. Make an appointment either on the Spanish consulate or in [Spain](https://icp.administracionelectronica.gob.es/icpplus/citar?p=46&locale=es) - For Valencia, new times are usually released on Friday around 9 AM.
-2. Fill [Form EX-15](https://sede.policia.gob.es/portalCiudadano/sede_electronica/extranjeria/EX15.pdf)
+2. Fill [Form EX-15](https://www.inclusion.gob.es/documents/410169/2156469/15-Formulario_NIE_y_certificados.pdf)
 3. Fill [Form 790](https://sede.policia.gob.es/Tasa790_012/) and pay, you need to pay it in a Bank in advance, you can find a random NIE number on the internet if it asks for it.
 
 * Can be used to get a job contract (still need the vista/passport)
