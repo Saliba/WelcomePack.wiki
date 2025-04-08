@@ -24,6 +24,6 @@
 * Spain
    * [NIE](https://github.com/Saliba/WelcomePack/wiki/NIE)
    * [Beckham Law](https://github.com/Saliba/WelcomePack/wiki/beckham-law)
-   * [Tax Declaration](https://github.com/Saliba/WelcomePack/wiki/tax-declaration-es)
+   * [Tax Declaration](https://github.com/Saliba/WelcomePack/wiki/Spanish-tax-delcaration)
    * [Public Health](https://github.com/Saliba/WelcomePack/wiki/Public-Health)
    * [Transfer your Vehicle](https://github.com/Saliba/WelcomePack/wiki/Transfer-your-vehicle)
