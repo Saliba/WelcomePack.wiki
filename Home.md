@@ -27,5 +27,5 @@
    * [Tax Declaration](https://github.com/Saliba/WelcomePack/wiki/Spanish-tax-declaration)
    * [Public Health](https://github.com/Saliba/WelcomePack/wiki/Public-Health)
    * [Transfer your Vehicle](https://github.com/Saliba/WelcomePack/wiki/Transfer-your-vehicle)
-   * [Crypto Cards with cashback](https://github.com/Saliba/WelcomePack/wiki/Crypto-cards-with-cashback)
+   * [Credit Cards](https://github.com/Saliba/WelcomePack/wiki/Credit-cards)
    * [Exchange EU Driver license](https://github.com/Saliba/WelcomePack/wiki/Exchange-driver-license)
