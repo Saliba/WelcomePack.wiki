@@ -1,5 +1,5 @@
 # Amex
-There are some options available, either platinum or gold offer free lounge access
+There are some options available, either platinum or metal offer free lounge access
 
 https://americanexpress.com/es-es/referral/gold?ref=lUCASFTlC3&XL=MNTNS
 
