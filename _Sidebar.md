@@ -5,7 +5,6 @@
    * Money
       * [Bank account](https://github.com/Saliba/WelcomePack/wiki/bank-account)
       * [Money Transfer](https://github.com/Saliba/WelcomePack/wiki/money-transfer)
-      * [CreditCard](https://github.com/Saliba/WelcomePack/wiki/credit-card)
       * [Tax Declaration](https://github.com/Saliba/WelcomePack/wiki/tax-declaration)
    * Nationality
       * [Visa/Naturalization](https://github.com/Saliba/WelcomePack/wiki/visa-naturalization)
