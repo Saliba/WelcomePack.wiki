@@ -15,6 +15,17 @@
 
 Você não perde a nacionalidade holandesa se tiver vivido no Brasil 5 anos antes de completar 18, com base em https://ind.nl/en/dutch-citizenship/losing-dutch-nationality
 
-<img width="976" height="501" alt="image" src="https://github.com/user-attachments/assets/04d57527-cd40-46a0-8c27-362b3922c9cc" />
+## Depois que receber um email com o Diário Oficial da União em anexo, você deve:
 
+* Enviar um e-mail para delemig.drex.srmg@pf.gov.br com o seguinte conteudo
+> Olá, em [ANO] eu tive que revogar a minha nacionalidade Brasileira pois tinha 
+> adquirido a nacionalidade Holandesa.
+> Esse ano eu fiz o requerimento para reaquisição de nacionalidade com fundamento no art. 12, § 5º, inciso II, da Constituição Federal, com redação dada pela Emenda Constitucional nº 131, de 3 de outubro de 2023 e a reaquisição foi publicada no dia [DIA DO DOU] no DOU PORTARIA Nº [NUMERO], DE [DATA] que está em anexo.
+> Gostaria de solicitar a atualização do sistema SONAR para que conste que sou Brasileira/Brasileiro novamente.
+
+* Regularizar o título de eleitor accessando [TSE](https://www.tse.jus.br/servicos-eleitorais/autoatendimento-eleitoral#/)
+  * Escolha 5. Regularize seu título eleitoral cancelado
+  * Envie os documentos requeridos e aguarde, 
+  * Caso falte algum documento, te enviaram um email pedindo
+  * Esse passo também pode ser feito no Brasil buscando um cartorio eleitoral perto da sua casa, se fizer isso, a regularização é imediata.
 
