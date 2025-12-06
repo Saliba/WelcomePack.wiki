@@ -1,6 +1,6 @@
-# Com base no art. 12, § 5º, inciso II, da Constituição Federal, com redação dada pela Emenda Constitucional nº 131, de 3 de outubro de 2023 é possivel requerer novamente a nacionalidade Brasileira gratuitamente.
+## Com base no art. 12, § 5º, inciso II, da Constituição Federal, com redação dada pela Emenda Constitucional nº 131, de 3 de outubro de 2023 é possivel requerer novamente a nacionalidade Brasileira gratuitamente.
 
-## Para fazer isso você somente necessita de criar uma petição no site do [SEI](http://sei.mj.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0)
+### Para fazer isso você somente necessita de criar uma petição no site do [SEI](http://sei.mj.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0)
 
 * Criar uma conta ou logar
 * Clicar em Peticionamento
